@@ -1,0 +1,9 @@
+version,coût,stratégie,exactitude (%),appels moyens,récompense moyenne
+v2,0.1,Sans vérification,83.5,1.0,0.835
+v2,0.1,Fixe,85.0,2.18,0.732
+v2,0.1,Heuristique,84.5,1.6,0.785
+v2,0.1,Appris (Q-learning),83.5,1.0,0.835
+v1,0.1,Sans vérification,83.5,1.0,0.835
+v1,0.1,Fixe,74.5,2.31,0.614
+v1,0.1,Heuristique,79.5,1.62,0.733
+v1,0.1,Appris (Q-learning),83.5,1.0,0.835

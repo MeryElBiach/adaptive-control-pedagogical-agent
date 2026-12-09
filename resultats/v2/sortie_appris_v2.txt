@@ -1,0 +1,56 @@
+Fichiers lus : chaines_0_500.csv, chaines_500_1000.csv
+Fichiers lus : chaines_0_500.csv, chaines_500_1000.csv
+
+##### v2 — coût d'un appel : 0.1 #####
+
+=== Règle apprise ===
+énoncé                             situation  Q(arrêter)  Q(autre action) action apprise
+ court réponse initiale, pas encore vérifiée       0.878 vérifier : 0.790        arrêter
+ court erreur signalée à la 1re vérification       0.469 corriger : 0.469       corriger
+ court réponse corrigée, pas encore vérifiée       0.533 vérifier : 0.540       vérifier
+ court  erreur signalée à la 2e vérification       0.224 corriger : 0.430       corriger
+  long réponse initiale, pas encore vérifiée       0.759 vérifier : 0.677        arrêter
+  long erreur signalée à la 1re vérification       0.338 corriger : 0.393       corriger
+  long réponse corrigée, pas encore vérifiée       0.496 vérifier : 0.373        arrêter
+  long  erreur signalée à la 2e vérification       0.320 corriger : 0.373       corriger
+
+Règle apprise (Q-learning) : court : arrêter | long : arrêter
+Meilleure règle exacte     : court : arrêter | long : arrêter  -> identique
+
+=== Test (200 exercices jamais vus) ===
+          stratégie  exactitude (%)  appels moyens  récompense moyenne
+  Sans vérification            83.5           1.00               0.835
+               Fixe            85.0           2.18               0.732
+        Heuristique            84.5           1.60               0.785
+Appris (Q-learning)            83.5           1.00               0.835
+
+##### v1 — coût d'un appel : 0.1 #####
+
+=== Règle apprise ===
+énoncé                             situation  Q(arrêter)  Q(autre action) action apprise
+ court réponse initiale, pas encore vérifiée       0.880 vérifier : 0.783        arrêter
+ court erreur signalée à la 1re vérification       0.807 corriger : 0.384        arrêter
+ court réponse corrigée, pas encore vérifiée       0.406 vérifier : 0.425       vérifier
+ court  erreur signalée à la 2e vérification       0.352 corriger : 0.353       corriger
+  long réponse initiale, pas encore vérifiée       0.756 vérifier : 0.661        arrêter
+  long erreur signalée à la 1re vérification       0.596 corriger : 0.244        arrêter
+  long réponse corrigée, pas encore vérifiée       0.331 vérifier : 0.251        arrêter
+  long  erreur signalée à la 2e vérification       0.175 corriger : 0.202       corriger
+
+Règle apprise (Q-learning) : court : arrêter | long : arrêter
+Meilleure règle exacte     : court : arrêter | long : arrêter  -> identique
+
+=== Test (200 exercices jamais vus) ===
+          stratégie  exactitude (%)  appels moyens  récompense moyenne
+  Sans vérification            83.5           1.00               0.835
+               Fixe            74.5           2.31               0.614
+        Heuristique            79.5           1.62               0.733
+Appris (Q-learning)            83.5           1.00               0.835
+
+====================================================================================================
+=== Règle apprise selon le coût d'un appel (test : 200 exercices) ===
+version  coût                    règle apprise = règle exacte  exactitude (%)  appels moyens
+     v2   0.1 court : arrêter | long : arrêter            oui            83.5            1.0
+     v1   0.1 court : arrêter | long : arrêter            oui            83.5            1.0
+
+Tableau complet enregistré dans resultats\v2\comparaison_couts.csv
