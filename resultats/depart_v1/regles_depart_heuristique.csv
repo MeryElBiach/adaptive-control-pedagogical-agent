@@ -1,0 +1,9 @@
+situation,heuristique (départ),règle finale
+"court, réponse initiale",arrêter,arrêter
+"court, après un 1er WRONG",arrêter,arrêter
+"court, réponse corrigée",arrêter,arrêter
+"court, après un 2e WRONG",arrêter,corriger
+"long, réponse initiale",vérifier,arrêter
+"long, après un 1er WRONG",corriger,arrêter
+"long, réponse corrigée",arrêter,arrêter
+"long, après un 2e WRONG",arrêter,corriger
