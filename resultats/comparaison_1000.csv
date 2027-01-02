@@ -1,0 +1,37 @@
+version,exercices,énoncés,n,stratégie,exactitude (%),appels moyens,récompense moyenne
+v1,1 000 exercices,tous,1000,Sans vérification,82.4,1.0,0.824
+v1,1 000 exercices,tous,1000,Fixe,73.1,2.28,0.603
+v1,1 000 exercices,tous,1000,Heuristique,78.8,1.6,0.728
+v1,1 000 exercices,courts,525,Sans vérification,88.6,1.0,0.886
+v1,1 000 exercices,courts,525,Fixe,77.7,2.3,0.648
+v1,1 000 exercices,courts,525,Heuristique,88.6,1.0,0.886
+v1,1 000 exercices,longs,475,Sans vérification,75.6,1.0,0.756
+v1,1 000 exercices,longs,475,Fixe,68.0,2.27,0.553
+v1,1 000 exercices,longs,475,Heuristique,68.0,2.27,0.553
+v1,200 de test,tous,200,Sans vérification,83.5,1.0,0.835
+v1,200 de test,tous,200,Fixe,74.5,2.31,0.614
+v1,200 de test,tous,200,Heuristique,79.5,1.62,0.733
+v1,200 de test,courts,105,Sans vérification,90.5,1.0,0.905
+v1,200 de test,courts,105,Fixe,81.0,2.31,0.678
+v1,200 de test,courts,105,Heuristique,90.5,1.0,0.905
+v1,200 de test,longs,95,Sans vérification,75.8,1.0,0.758
+v1,200 de test,longs,95,Fixe,67.4,2.29,0.544
+v1,200 de test,longs,95,Heuristique,67.4,2.29,0.544
+v2,1 000 exercices,tous,1000,Sans vérification,82.4,1.0,0.824
+v2,1 000 exercices,tous,1000,Fixe,85.0,2.2,0.73
+v2,1 000 exercices,tous,1000,Heuristique,84.2,1.6,0.782
+v2,1 000 exercices,courts,525,Sans vérification,88.6,1.0,0.886
+v2,1 000 exercices,courts,525,Fixe,90.1,2.14,0.787
+v2,1 000 exercices,courts,525,Heuristique,88.6,1.0,0.886
+v2,1 000 exercices,longs,475,Sans vérification,75.6,1.0,0.756
+v2,1 000 exercices,longs,475,Fixe,79.4,2.26,0.667
+v2,1 000 exercices,longs,475,Heuristique,79.4,2.26,0.667
+v2,200 de test,tous,200,Sans vérification,83.5,1.0,0.835
+v2,200 de test,tous,200,Fixe,85.0,2.18,0.732
+v2,200 de test,tous,200,Heuristique,84.5,1.6,0.785
+v2,200 de test,courts,105,Sans vérification,90.5,1.0,0.905
+v2,200 de test,courts,105,Fixe,91.4,2.11,0.803
+v2,200 de test,courts,105,Heuristique,90.5,1.0,0.905
+v2,200 de test,longs,95,Sans vérification,75.8,1.0,0.758
+v2,200 de test,longs,95,Fixe,77.9,2.26,0.653
+v2,200 de test,longs,95,Heuristique,77.9,2.26,0.653
